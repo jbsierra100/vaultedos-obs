@@ -67,7 +67,7 @@ const A = [null,
    dial(X, 547.8, 459.15, { time: 1, num: 1, sw: 440 }); logo(902, 372, 112, '#fff');
    TC(X - 2, 465.3, 480, mm, 'font-size:150px;font-weight:700;letter-spacing:-3px', 'cd'); fade();
    T(797, 628, 'STARTING SOON', `font-size:40px;font-weight:700;background:linear-gradient(8.8deg,#389abf -3.4%,#8bf1f1 47.4%,${mint} 96.2%);-webkit-background-clip:text;background-clip:text;color:transparent`);
-   h += `<div class="abs lt" style="left:76.5px;top:910px;width:470px;height:111px"><div class="abs" style="left:0;top:0;width:4px;height:110px;background:${mint}"></div><div class="t" style="left:32px;top:1px;font-size:46px;font-weight:600;line-height:55.2px">The broadcast will<br>begin shortly</div></div>`; liveA(); },
+   T(64, 986, '<span style="font-weight:600">The broadcast</span> will begin shortly', 'font-size:36px;line-height:43.2px;font-weight:300', 'in'); liveA(); },
  () => { cam(0, 0, 1920, 1080, ''); logo(80, 74, 88, '#fff'); liveA(); plateC(0, 854, troy); chat(1390, 420, 450, 580); },
  () => { slide(80, 180, 1280, 720); cam(1400, 180, 440, 330, ''); bgA(1920, 1080, rr(80, 180, 1280, 720, 24) + rr(1400, 180, 440, 330, 24));
    h += `<div class="abs" style="left:1400px;top:180px;width:440px;height:330px;border-radius:24px;overflow:hidden"><div class="abs lt r" style="inset:0">`; const o = h; h = '';
